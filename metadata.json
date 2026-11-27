@@ -1,0 +1,6 @@
+{
+  "name": "ChitraKatha Studio",
+  "description": "Ghibli-inspired 3D storyboard production suite and Gemini Omni image-to-video animator for 'স্বামীর গোপন শপিং ও স্ত্রীর বাজিমাত'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
